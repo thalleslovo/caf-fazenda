@@ -1,0 +1,339 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Layout geral */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Cabeçalho */
+header {
+    background: #4B382A;
+    /* tom café escuro */
+    color: #FFF8F0;
+    /* bege claro */
+    padding: 20px 0;
+}
+
+
+
+header h1 {
+    display: inline-block;
+    margin-left: 0.5vh;
+}
+
+header nav {
+    float: right;
+    margin-right: 10px;
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+    display: inline;
+    margin-left: 15px;
+}
+
+header nav ul li a {
+    color: #FFF8F0;
+    font-weight: bold;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+    background: url('../img/hero.jpg') no-repeat center center/cover;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4B382A;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin: 10px 0 20px 0;
+}
+
+.hero .btn {
+    background: #3F5E3F;
+    /* verde folhagem */
+    color: #FFF8F0;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.hero .btn:hover {
+    background: #2e4f2e;
+}
+
+/* Seções de cards */
+.destaques {
+    padding: 40px 20;
+}
+
+.destaques .card1 {
+    text-align: center;
+    margin: 20px;
+    padding-bottom: 50px;
+}
+
+.destaques .card1 img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.destaques .card1 img:hover{
+   transform: scale(1.1)  
+
+}
+
+.destaques .card1 h3 {
+   
+    margin: 15px 0 10px;
+    color: #4B382A;
+}
+
+.destaques .card1 p {
+    color: #666;
+}
+
+.destaques .card2 {
+    text-align: center;
+    margin: 20px;
+    padding-bottom: 50px;
+}
+
+.destaques .card2 img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.destaques .card2 img:hover{
+   transform: scale(1.1)
+   
+
+}
+
+.destaques .card2 h3 {
+    padding-top: 20px;
+    margin: 15px 0 10px;
+    color: #4B382A;
+}
+
+.destaques .card2 p {
+    color: #666;
+}
+
+.destaques .card3 {
+    text-align: center;
+    margin: 20px;
+    padding: 50px;
+}
+
+.destaques .card3 img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.destaques .card3 img:hover{
+   transform: scale(1.1)
+   
+
+}
+
+.destaques .card3 h3 {
+    padding-top: 20px;
+    margin: 15px 0 10px;
+    color: #4B382A;
+}
+
+.destaques .card3 p {
+    color: #666;
+}
+
+
+
+/* Produtos destaque */
+.produtos-destaque {
+    padding: 40px 0;
+    background: #FFF8F0;
+}
+
+.grid-produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.produto {
+    flex: 1 1 calc(33.33% - 20px);
+    background: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.produto {
+    padding-top: 20px;
+}
+
+.produto img {
+    width: 100%;
+    height: 350px;
+    border-radius: 5px;
+    
+}
+.produto img:hover{
+     transform: scale(1.1)
+}
+
+.produto h4 {
+    margin: 10px 0 5px;
+    color: #4B382A;
+}
+
+.produto p {
+    color: #333;
+}
+
+/* Sobre */
+.sobre,
+.valores {
+    padding: 40px 0;
+}
+
+.sobre img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.sobre h2{
+    
+    padding: 20px;
+    text-align: center;
+    
+}
+
+
+
+
+
+/* Contato */
+.contato {
+    padding: 40px 0;
+}
+
+.contato form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.contato form label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.contato form input,
+.contato form textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contato form button {
+    margin-top: 15px;
+    padding: 10px;
+    background: #4B382A;
+    color: #FFF8F0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contato form button:hover {
+    background: #3a2f28;
+}
+
+/* Footer */
+footer {
+    background: #3F5E3F;
+    color: #FFF8F0;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+
+    .header h1 {
+        text-align: center;
+
+    }
+
+    .grid-produtos {
+        flex-direction: column;
+    }
+
+    header nav {
+        float: none;
+        text-align: center;
+    }
+
+    header nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+}
+
+@media(min-width: 768px){
+    header h1{
+        text-align: center;
+    }
+
+    header nav{
+        text-align: center;
+    }
+}
